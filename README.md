@@ -8,6 +8,8 @@
 
 End-to-end UI test framework for the [SauceDemo](https://www.saucedemo.com/) store. It drives the checkout journey from login to order confirmation, with a layered design that is easy to extend, configure per environment and run in CI.
 
+**Latest test report:** [mnqobeey.github.io/SauceDemo_Automation_Framework](https://mnqobeey.github.io/SauceDemo_Automation_Framework/)
+
 ## Coverage
 
 | Feature | Scenario | Tags |
@@ -78,7 +80,7 @@ Each run writes reports to `target/`:
 
 ## Continuous integration
 
-- **GitHub Actions** ([`ci.yml`](.github/workflows/ci.yml)) runs the suite headless on every push and pull request, and uploads the reports as a build artifact.
+- **GitHub Actions** ([`ci.yml`](.github/workflows/ci.yml)) runs the suite headless on every push, on every pull request and weekly. It uploads the reports as a build artifact and publishes the latest `main` run to [GitHub Pages](https://mnqobeey.github.io/SauceDemo_Automation_Framework/).
 - **Jenkins** ([`Jenkinsfile`](Jenkinsfile)) runs a declarative pipeline with compile and test stages. It publishes JUnit results and archives the Cucumber reports.
 
 ## Project structure
